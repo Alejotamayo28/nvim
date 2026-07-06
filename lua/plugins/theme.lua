@@ -1,0 +1,1 @@
+/home/alejotamayo28/.config/omarchy/current/theme/neovim.lua
